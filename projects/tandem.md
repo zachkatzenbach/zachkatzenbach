@@ -2,6 +2,12 @@
 
 Tandem is a shared budgeting app for two people. Users can import transactions, review suggested categories, split expenses, and see weekly spending summaries.
 
+## Demo
+
+![Tandem transaction review with a synthetic café purchase](images/tandem-review.png)
+
+The local demo uses synthetic transactions. The review screen can split a purchase, remember a merchant rule, or save a one-time category decision.
+
 ## How it works
 
 ```mermaid

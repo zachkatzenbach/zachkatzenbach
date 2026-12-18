@@ -2,6 +2,12 @@
 
 SalesMind is a full-stack lead tracker with a Kanban board and an outreach drafting workflow. It uses a language model through Ollama to draft an email from lead details and a configurable prompt.
 
+## Demo
+
+![SalesMind approval queue with a synthetic lead and an editable outreach draft](images/salesmind-approvals.png)
+
+The local demo uses a fictional lead and a preloaded draft.
+
 ## How it works
 
 ```mermaid
